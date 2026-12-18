@@ -1,0 +1,39 @@
+{
+  "title": "Gravity 5s Shorts",
+  "duration": 8,
+  "audio": "./assets/gravity-voice.wav",
+  "headline": "ถ้าเกิดแรงโน้มถ่วงโลก",
+  "background": "./assets/bg_street.png",
+  "layers": [
+    {
+      "id": "car_yellow",
+      "label": "CAR",
+      "color": "#f4a261",
+      "image": "./assets/car_yellow.png",
+      "baseX": 0.22,
+      "baseY": 0.76,
+      "scale": 0.34,
+      "floatStart": 0.5,
+      "floatEnd": 5.5,
+      "liftY": -0.22,
+      "tiltDeg": 14
+    },
+    {
+      "id": "chars_group",
+      "label": "2D CHARS",
+      "color": "#2ec4b6",
+      "image": "./assets/chars_group.png",
+      "baseX": 0.56,
+      "baseY": 0.60,
+      "scale": 0.36,
+      "floatStart": 0.8,
+      "floatEnd": 5.5,
+      "liftY": -0.18,
+      "tiltDeg": -8
+    }
+  ],
+  "subtitles": [
+    { "start": 0, "end": 3.5, "text": "ถ้าเกิด แรงโน้มถ่วงโลก" },
+    { "start": 3.5, "end": 8, "text": "หายไปแค่ 5 วินาที\nจะเกิดอะไรขึ้น" }
+  ]
+}
